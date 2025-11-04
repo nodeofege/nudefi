@@ -1,0 +1,107 @@
+body {
+  font-family: 'Inter', sans-serif;
+  background: #0d0d0d;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-around;
+  background: linear-gradient(90deg, #141414, #1f1f1f);
+  padding: 10px;
+  position: sticky;
+  top: 0;
+  border-bottom: 1px solid #222;
+}
+
+.tab-btn {
+  background: none;
+  border: none;
+  color: #bbb;
+  font-size: 16px;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.tab-btn.active, .tab-btn:hover {
+  color: #f39c12;
+}
+
+main {
+  padding: 20px;
+  text-align: center;
+}
+
+.upload-section {
+  margin: 20px;
+}
+
+button {
+  background: #f39c12;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #e67e22;
+}
+
+#gallery img {
+  width: 120px;
+  height: 120px;
+  border-radius: 10px;
+  margin: 10px;
+  object-fit: cover;
+  border: 2px solid #f39c12;
+}
+
+#xpDisplay {
+  font-size: 20px;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.feed {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.post {
+  background: #1a1a1a;
+  border-radius: 12px;
+  padding: 10px;
+  width: 160px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+.post img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.username {
+  margin-top: 5px;
+  font-weight: bold;
+}
+
+.like-btn {
+  background: none;
+  border: none;
+  color: #888;
+  cursor: pointer;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.like-btn.liked {
+  color: #e74c3c;
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NudeFi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <button class="tab-btn active" data-tab="home">🏠 Ana Sayfa</button>
+    <button class="tab-btn" data-tab="explore">🔍 Keşfet</button>
+    <button class="tab-btn" data-tab="wallet">👛 Cüzdan</button>
+  </nav>
+
+  <main>
+    <section id="home" class="tab-content active">
+      <h1>NudeFi</h1>
+      <p>Kripto fenomenleri kendi fotoğraflarını yükledikçe XP kasıyor.</p>
+      <div class="upload-section">
+        <input type="file" id="photoInput" accept="image/*" />
+        <button id="uploadBtn">Fotoğrafı Yükle</button>
+      </div>
+      <div id="xpDisplay">XP: 0</div>
+      <div id="gallery"></div>
+    </section>
+
+    <section id="explore" class="tab-content">
+      <h2>Keşfet</h2>
+      <div id="feed" class="feed"></div>
+    </section>
+
+    <section id="wallet" class="tab-content">
+      <h2>Cüzdan Bağla</h2>
+      <p>Bu özellik yakında aktif olacak.</p>
+      <button class="connect-btn">Cüzdanı Bağla</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
